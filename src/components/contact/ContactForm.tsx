@@ -48,6 +48,19 @@ export default function ContactForm() {
   const idOf = (field: keyof ContactMessage) => `${uid}-${field}`;
   const describe = (field: keyof ContactMessage) => (errors[field] ? `${idOf(field)}-error` : undefined);
   const sentHeading = useRef<HTMLHeadingElement>(null);
+  // A signed, timestamped token from the server: the route only accepts a message that brings one back
+  const token = useRef("");
+  const fetchToken = () =>
+    fetch("/api/contact", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((d: { token?: string }) => {
+        token.current = d.token ?? "";
+      })
+      .catch(() => {});
+
+  useEffect(() => {
+    fetchToken();
+  }, []);
 
   // The form is swapped out on success, so take focus to the confirmation rather than letting it fall to <body>
   useEffect(() => {
@@ -79,9 +92,11 @@ export default function ContactForm() {
     const res = await fetch("/api/contact", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...values, website, lang }),
+      body: JSON.stringify({ ...values, website, lang, token: token.current }),
     }).catch(() => null);
-    const data = (await res?.json().catch(() => null)) as { ok?: boolean; error?: string; errors?: ContactErrors } | null;
+    const data = (await res?.json().catch(() => null)) as { ok?: boolean; error?: string; errors?: ContactErrors; retry?: boolean } | null;
+    // The token was missing or expired: get a fresh one so the next press goes through
+    if (data?.retry) fetchToken();
 
     if (res?.ok && data?.ok) {
       // GA4's recommended event for a lead; the topic says what kind of project it is

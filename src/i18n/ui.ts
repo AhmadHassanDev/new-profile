@@ -169,6 +169,7 @@ const en = {
       read: "Couldn't read the message.",
       unset: "The form isn't connected yet. Please use WhatsApp or email for now.",
       failed: "Something went wrong sending that. Please try again or use WhatsApp.",
+      retry: "The form needed a refresh. Please press send again.",
     },
   },
   aboutPage: {
@@ -387,6 +388,7 @@ const ar: Dict = {
       read: "مقدرتش أقرا الرسالة.",
       unset: "الفورم لسه مش متوصّلة. كلمني على واتساب أو الإيميل دلوقتي.",
       failed: "حصلت مشكلة وأنا ببعتها. جرّب تاني أو كلمني على واتساب.",
+      retry: "الفورم كانت محتاجة تتحدّث. دوس إرسال تاني.",
     },
   },
   aboutPage: {
