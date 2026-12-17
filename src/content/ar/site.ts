@@ -37,6 +37,10 @@ export const KIND_AR: Record<string, string> = {
   "Landing page · Food & beverage": "لاندينج بيدج · أكل ومشروبات",
   "Mobile app · Fintech": "تطبيق موبايل · فينتك",
   "Web app · Verto Technologies": "تطبيق ويب · Verto Technologies",
+  "Website · Media intelligence": "موقع · رصد إعلامي",
+  "Website · Enterprise tech": "موقع · تكنولوجيا للشركات",
+  "Website · Event tech": "موقع · تكنولوجيا إيفنتات",
+  "Website · Events & exhibitions": "موقع · إيفنتات ومعارض",
 };
 
 /** Display text for what `typeOf` returns (the Work filter's "Type" options, `SERVICES[].type`) */
@@ -49,6 +53,45 @@ export const TYPE_AR: Record<string, string> = {
 
 // Every project, including ones still waiting on their cover
 const ALL_PROJECTS: Project[] = [
+  {
+    slug: "swifteyes",
+    name: "SwiftEyes",
+    kind: "Website · Media intelligence",
+    year: "2026",
+    summary:
+      "تصميم وتطوير موقع SwiftEyes، منصة Verto Technologies لرصد الإعلام بالذكاء الاصطناعي في الخليج، وفي الهيرو تقرير إعلامي مجاني لأي براند.",
+    disciplines: ["UI design", "Front-end"],
+    cover: "/work/swifteyes.webp",
+  },
+  {
+    slug: "verto",
+    name: "Verto Technologies",
+    kind: "Website · Enterprise tech",
+    year: "2026",
+    summary:
+      "تصميم وتطوير موقع Verto Technologies، شركة البرمجيات اللي في الرياض ورا SwiftRise و SwiftEyes: خمس صفحات بالإنجليزي والعربي، من الوايرفريمز لسيستم كامل للموشن.",
+    disciplines: ["UI design", "Front-end"],
+    cover: "/work/verto.webp",
+  },
+  {
+    slug: "swiftrise",
+    name: "SwiftRise",
+    kind: "Website · Event tech",
+    year: "2026",
+    summary:
+      "تصميم وتطوير موقع SwiftRise، منصة الإيفنتات بتاعة Verto Technologies اللي خدت جايزة: التسجيل، والدخول بـQR و NFC و RFID، والبادجات، والتحليلات اللايف، بالإنجليزي والعربي.",
+    disciplines: ["UI design", "Front-end"],
+    cover: "/work/swiftrise.webp",
+  },
+  {
+    slug: "expo-visions",
+    name: "Expo Visions",
+    kind: "Website · Events & exhibitions",
+    year: "2026",
+    summary: "تصميم وتطوير موقع Expo Visions، وكالة سعودية للإيفنتات والمعارض والرعايات، بالإنجليزي والعربي.",
+    disciplines: ["UI design", "Front-end"],
+    cover: "/work/expo-visions.webp",
+  },
   {
     slug: "pmg",
     name: "PMG",

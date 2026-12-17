@@ -25,6 +25,45 @@ export const COVER_HEIGHT = 1565;
 // Every project, including ones still waiting on their cover
 const ALL_PROJECTS: Project[] = [
   {
+    slug: "swifteyes",
+    name: "SwiftEyes",
+    kind: "Website · Media intelligence",
+    year: "2026",
+    summary:
+      "Website design and build for SwiftEyes, Verto Technologies' AI media intelligence platform for the Gulf, with a free media snapshot of any brand right in the hero.",
+    disciplines: ["UI design", "Front-end"],
+    cover: "/work/swifteyes.webp",
+  },
+  {
+    slug: "verto",
+    name: "Verto Technologies",
+    kind: "Website · Enterprise tech",
+    year: "2026",
+    summary:
+      "Website design and build for Verto Technologies, the Riyadh software company behind SwiftRise and SwiftEyes: five pages in English and Arabic, from wireframes to a motion system.",
+    disciplines: ["UI design", "Front-end"],
+    cover: "/work/verto.webp",
+  },
+  {
+    slug: "swiftrise",
+    name: "SwiftRise",
+    kind: "Website · Event tech",
+    year: "2026",
+    summary:
+      "Website design and build for SwiftRise, Verto Technologies' award-winning event platform: registration, QR, NFC and RFID check-in, badges and live analytics, in English and Arabic.",
+    disciplines: ["UI design", "Front-end"],
+    cover: "/work/swiftrise.webp",
+  },
+  {
+    slug: "expo-visions",
+    name: "Expo Visions",
+    kind: "Website · Events & exhibitions",
+    year: "2026",
+    summary: "Website design and build for Expo Visions, a Saudi agency for events, exhibitions and sponsorship, in English and Arabic.",
+    disciplines: ["UI design", "Front-end"],
+    cover: "/work/expo-visions.webp",
+  },
+  {
     slug: "pmg",
     name: "PMG",
     kind: "Website · Healthcare",
